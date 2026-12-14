@@ -1,0 +1,22 @@
+{
+  "name": "product-mapper",
+  "version": "0.1.0",
+  "description": "Record an exploratory browser session against a local web app and save it as a JSON map.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "record": "node src/record.ts",
+    "view": "node src/view.ts",
+    "test": "playwright test",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
